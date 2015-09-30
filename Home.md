@@ -2,15 +2,15 @@ O propósito mais geral desta pesquisa é desenvolver arranjos de produção de 
 
 Para tal, sugerimos que a pesquisa e o desenvolvimento estilistico, da eticidade e da efetiviade de arranjos produtivos, no caso do audiovisual documentário interativo, devam ser guiados para um horizonte de busca de integração entre os seguintes princípios: 
 
-* investigativismo (também chamado de pesquisa social amadora) 
-* colaborativismo (especialmente orientado para a promoção da democracia participativa) 
+* investigativismo (ou "pesquisa social amadora") 
+* colaborativismo (orientado para democracia participativa) 
 * revesabilidade actancial
 * cibertextualidade dinâmica, 
-* procedimentalidade ludica, 
+* procedimentalidade lúdica,
 
-Note o leitor que os dois primeiros ítens se referem a dimensões da eticidade do conjunto retórico, de poiese política, enquanto os dois últimos, a aspectos propriamente estilísticos, de poiese textual. A revesabilidade actancial aparece como ponto fulcral, veremos por que. 
+Note o leitor que os dois primeiros ítens se referem a dimensões da eticidade do conjunto retórico, de poiese política, enquanto os dois últimos, a aspectos propriamente estilísticos, de poiese textual. A revesabilidade actancial aparece como ponto fulcral -- veremos por que. 
 
-Todos estes princípios provém de inferências provenientes de pesquisas prévias sobre o documentário contemporâneo e sobre a história do audiovisual documentário. A deriva temporal do audiovisual documentário, a nosso juízo, manifesta as linhas gerais de uma luta por reconhecimento honnethiana (Honneth), cuja "evolução moral" se realiza em progressiva emancipação dos três [[polos actanciais pressupostos aos atos comunicativos audiovisuais documentários|Polos Actanciais do Ato de Cinema]]: 
+Todos estes princípios provém de inferências provenientes de pesquisas prévias sobre o documentário contemporâneo e sobre a história do audiovisual documentário (Neves 2010a, 2010b, 2011, 2013). A deriva temporal do audiovisual documentário, a nosso juízo, manifesta as linhas gerais de uma luta por reconhecimento honnethiana (Honneth), cuja "evolução moral" se realiza em progressiva emancipação dos três [[polos actanciais pressupostos aos atos comunicativos audiovisuais documentários|Polos Actanciais do Ato de Cinema]]: 
 * "diante da objetiva" o "actor" ganha cada vez mais poder de determinar a produção da imagem e a sua apropriação social; 
 * "detrás da objetiva", o "operator" tem cada vez mais compromisso com o ator social e legitimidade para manifestar pontos de vista situados, corporalmente marcados, não neutros (ou seja, um olhar corporificado em um que tem cor, gênero, idade, classe social, etnia, e outras marcas de não-neutralidade); e
 * "defronte a tela", o "spectator" abandona uma posição de teórico sobre o mundo, passando a ser endereçado como um sujeito político, que é instigado, mobilizado, comovido, comprometido (que deixa de ser um "espectador" ao qual são dirigidas representações pretensamente omniscientes e heterodiegéticas - o filme sabe e ensina tudo de fora do mundo e da história, para se tornar um "apreciador" do qual são demandadas ações no mundo histórico e social). 
